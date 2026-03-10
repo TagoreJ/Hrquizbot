@@ -1,0 +1,42 @@
+[
+    {
+        "question": "By 2026, what percentage of HR processes are expected to be automated or augmented by AI?",
+        "options": [
+            "20-30%",
+            "40-50%",
+            "60-70%",
+            "Over 80%"
+        ],
+        "answer": "60-70%"
+    },
+    {
+        "question": "Which of the following is projected to be the most critical skill for HR professionals in 2026?",
+        "options": [
+            "Traditional payroll processing",
+            "Data literacy and AI proficiency",
+            "Manual resume screening",
+            "Filing paperwork"
+        ],
+        "answer": "Data literacy and AI proficiency"
+    },
+    {
+        "question": "The shift towards 'skills-based hiring' means organizations will increasingly focus on:",
+        "options": [
+            "A candidate's college degree",
+            "Years of experience in a specific role",
+            "Verified competencies and abilities rather than formal credentials",
+            "The candidate's geographic location"
+        ],
+        "answer": "Verified competencies and abilities rather than formal credentials"
+    },
+    {
+        "question": "Why is 'Employee Experience' (EX) expected to be a top priority for HR leaders by 2026?",
+        "options": [
+            "It directly impacts retention and productivity in a hybrid work environment.",
+            "It is required by new labor laws.",
+            "It reduces the need for HR technology.",
+            "It focuses solely on increasing salaries."
+        ],
+        "answer": "It directly impacts retention and productivity in a hybrid work environment."
+    }
+]
